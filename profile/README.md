@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mlhkinfotech/mlhkinfotech/main/assets/logo-chrome.svg" alt="MLHK Infotech" width="220" />
+<img src="https://raw.githubusercontent.com/mlhkinfotech/.github/main/profile/logo.svg" alt="MLHK Infotech" width="220" />
 
 # MLHK Infotech
 
